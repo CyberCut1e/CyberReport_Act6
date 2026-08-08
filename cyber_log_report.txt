@@ -1,0 +1,51 @@
+
+===== CYBER THREAT LOG REPORT =====
+Name: jeffrey
+Handle: CyberCtu1e
+Start Time: 2026-08-07 19:41:07.754776
+End Time: 2026-08-07 19:42:37.481040
+Duration (minutes): 1.50
+Score: 9/10
+Rating: ADVANCED
+---- Threat Logs ----
+Threat: SMB Ransomware Attack
+ALERT: Possible brute force attempt detected
+CRITICAL: Ransomware activity suspected via
+-------------------
+Threat: SSH Brute Force Attack
+CRITICAL: Ransomware activity suspected via
+NOTICE: Suspicious traffic pattern detected targeting port 
+-------------------
+Threat: Proxy Web Exploit
+NOTICE: Suspicious traffic pattern detected targeting port 
+ALERT: Failed login attempt detected from 192.168.1.34 on port
+-------------------
+Threat: HTTP Web Exploit
+ALERT: Failed login attempt detected from 192.168.1.213 on port
+NOTICE: Suspicious traffic pattern detected targeting port 
+-------------------
+Threat: HTTPS Web Exploit
+ALERT: Failed login attempt detected from 192.168.1.233 on port
+CRITICAL: Ransomware activity suspected via
+-------------------
+Threat: DNS Amplification DDoS
+ALERT: Possible brute force attempt detected
+CRITICAL: Ransomware activity suspected via
+-------------------
+Threat: FTP Credential Sniffing
+ALERT: Possible brute force attempt detected
+CRITICAL: Ransomware activity suspected via
+-------------------
+Threat: MySQL Data Theft
+CRITICAL: Ransomware activity suspected via
+ALERT: Possible brute force attempt detected
+-------------------
+Threat: POP3 Credential Sniffing
+ALERT: Failed login attempt detected from 192.168.1.209 on port
+WARNING: Multiple authentication failures for service
+-------------------
+Threat: SMTP Phishing Campaign
+CRITICAL: Ransomware activity suspected via
+WARNING: Multiple authentication failures for service
+-------------------
+===================================
